@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+::-webkit-scrollbar{
+    display: none;
+}
+
 .all{
     padding: 20px;
 }
@@ -442,3 +446,40 @@
     color: white;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
+.lpc{
+    display: none;
+    padding: 30px;
+    height: 70vh;
+    display: flex;
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.lp{
+    text-align: center;
+    font-size: 30px;
+    font-style: italic;
+}
+
+
+
+@media(min-width: 522px){
+    .all, .navbr, .kraj{
+        display: none;
+    }
+
+    .lp{
+        display: block;
+    }
+
+    .lpc{
+        display: block;
+    }
+
+
+
+}
+
